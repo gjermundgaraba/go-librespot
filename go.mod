@@ -1,6 +1,6 @@
 module github.com/devgianlu/go-librespot
 
-go 1.25
+go 1.25.0
 
 toolchain go1.25.5
 
@@ -23,11 +23,11 @@ require (
 	github.com/stretchr/testify v1.11.1
 	github.com/xlab/vorbis-go v0.0.0-20210911202351-b5b85f1ec645
 	go.uber.org/goleak v1.3.0
-	golang.org/x/crypto v0.46.0
+	golang.org/x/crypto v0.51.0
 	golang.org/x/exp v0.0.0-20251209150349-8475f28825e9
-	golang.org/x/net v0.48.0
+	golang.org/x/net v0.55.0
 	golang.org/x/oauth2 v0.34.0
-	golang.org/x/sys v0.39.0
+	golang.org/x/sys v0.45.0
 	google.golang.org/protobuf v1.36.11
 )
 
